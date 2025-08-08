@@ -95,6 +95,10 @@
     ```shell
     pip install .
     ```
+    if report "no moduled named git"
+    ```shell
+    pip install -e . --use-pep517 --no-deps --no-build-isolation
+    ```
     Then, you will success to install fvdb.
     ```bash
     cd ../../
